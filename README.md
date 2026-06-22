@@ -1,4 +1,4 @@
-# PolicyOps (formerly DevX-HELIX)
+# PolicyOps 
 
 **PolicyOps** is a comprehensive Policy-as-Code governance and validation engine. It enables platform teams and developers to automatically validate infrastructure artifacts (Terraform, Kubernetes, Dockerfiles) against organizational policies defined in YAML. 
 
